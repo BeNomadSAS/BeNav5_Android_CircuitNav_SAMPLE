@@ -1,0 +1,22 @@
+{
+  "_comment": "Editable circuit definition — the file the sample loads (see CircuitCommandRepository). This example is a small loop through central Nice, France (Place Masséna → Vieux-Nice / Place Garibaldi → back); two waypoints carry a 'message' to demonstrate the per-waypoint message feature. Coordinates are approximate and map-matched to the nearest roads. Schema — waypoints[]: lon/lat required; optional heading (degrees clockwise from North), radius (m), avoidUTurn/useStartAngle/useStopRoadSide (YES/NO/UNDEF), ignoreTrafficDirection/ignoreRoadBlocks/ignoreRestrictions/ignorePoint (booleans), offRoadPolyline ([{lon,lat}] off-road section), and message (shown when that waypoint is reached during guidance — NOT shown for the first or last waypoint). options: startPercentage/stopPercentage (portion of the loop to drive), blockStartPercentage ([blockStartPercentage, startPercentage] is treated as blocked; a value >= startPercentage, or omitting the key / using null, disables it), freeDriveAuto (false = reroute back to the circuit when the driver leaves it, true = switch to free drive), freeDriveAutoResumeDistance (m), hidePassedCircuit, circuitPolylineStyle (map-style class id >= 10000 to override the circuit polyline style; 0 = keep the SDK's built-in circuit style), reroutingPopupTimeout (SECONDS; 0 = skip the free-drive popup and apply the configured freeDriveAuto behaviour automatically). Top-level startUTurnThreshold (m). This _comment key is ignored by the parser.",
+  "startUTurnThreshold": 3000,
+  "options": {
+    "startPercentage": 0.0,
+    "stopPercentage": 100.0,
+    "blockStartPercentage": 100.0,
+    "freeDriveAuto": false,
+    "freeDriveAutoResumeDistance": 500,
+    "hidePassedCircuit": true,
+    "circuitPolylineStyle": 0,
+    "reroutingPopupTimeout": 20
+  },
+  "waypoints": [
+    { "lon": 7.27060, "lat": 43.69666 },
+    { "lon": 7.27480, "lat": 43.69850, "message": "Checkpoint 1 — Vieux-Nice" },
+    { "lon": 7.27840, "lat": 43.70050 },
+    { "lon": 7.27420, "lat": 43.69960, "message": "Halfway — heading back to Masséna" },
+    { "lon": 7.27050, "lat": 43.69780 },
+    { "lon": 7.27030, "lat": 43.69690 }
+  ]
+}

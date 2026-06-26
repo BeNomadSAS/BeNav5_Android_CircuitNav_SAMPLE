@@ -1,0 +1,24 @@
+# --- Secrets (never commit) ---------------------------------------------------
+# Nexus credentials + mSDK purchase UUID. Commit local.properties.sample instead.
+/local.properties
+
+# --- Generated / build output -------------------------------------------------
+.gradle/
+/build
+/app/build
+/.kotlin
+/captures
+.externalNativeBuild
+.cxx
+
+# --- IDE / OS -----------------------------------------------------------------
+.idea/
+*.iml
+.DS_Store
+
+# --- Internal (not part of the client deliverable) ----------------------------
+# Scratch notes, implementation plan, internal review, and Claude Code local config.
+/.exploration
+/PLAN.md
+/FEEDBACK.md
+/.claude/
